@@ -1,5 +1,5 @@
 # The Robots Moved In: one-line joke entry.
-# Writes the single judged line, exactly as gated, to /output/entry.txt.
+# Writes the single judged line, exactly as gated, to /output/entry.txt. Stdlib only.
 import os
 
 LINE = "The robots moved in politely: my fridge orders milk before I run out, and somehow I'm now asking it whether we're expecting guests."
